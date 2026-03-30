@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "math": {
+      "transport": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp",
+        "python",
+        "/Users/mathieu/datashare/2060io/mcp-demo/server.py"
+      ]
+    }
+  }
+}
